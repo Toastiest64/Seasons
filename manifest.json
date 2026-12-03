@@ -1,0 +1,184 @@
+{
+ "version": "3995cbbdfd7f5873",
+ "built": 1796075644,
+ "assetFiles": 3960,
+ "assetBytes": 264704774,
+ "files": [
+  {
+   "name": "libg.wasm.gz",
+   "path": "engine/libg.wasm.4f8e254f.gz",
+   "sha256": "4f8e254f536e811f2e3face9441ccf2a4e70a4a39687b4739d7a3ae00c3a21d8",
+   "size": 20368084,
+   "raw": 154581918,
+   "kind": "wasm"
+  },
+  {
+   "name": "libg.img.gz",
+   "path": "engine/libg.img.3493a56c.gz",
+   "sha256": "3493a56c6f401eeb1f78bb8bd8879830af7a81c4879c29befd0c6146d2d0cb56",
+   "size": 4494299,
+   "raw": 11665408,
+   "kind": "img"
+  },
+  {
+   "name": "libg.js",
+   "path": "engine/libg.js",
+   "sha256": "cb91fb89484ff18277603ebd631a57ccff77e9c8556e278dcaf06cb9fcc57826",
+   "size": 248789,
+   "raw": 248789,
+   "kind": "glue"
+  },
+  {
+   "name": "assets.000.gz",
+   "path": "assets/assets.000.bcecab0d.gz",
+   "sha256": "bcecab0d588cb0b2ae11f14e12faae089edebad085b7a6b5f281b1f73bd30780",
+   "size": 14444257,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.001.gz",
+   "path": "assets/assets.001.496f41e9.gz",
+   "sha256": "496f41e9d1295514c6e21b36d1217a1170d8f0c3a26883b418963ab8c5e46944",
+   "size": 13177778,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.002.gz",
+   "path": "assets/assets.002.0e94a931.gz",
+   "sha256": "0e94a9317995fa721b3722b99652fe4f0b1fc915dc865f08eac7726049827e28",
+   "size": 3033871,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.003.gz",
+   "path": "assets/assets.003.07d59762.gz",
+   "sha256": "07d597622e8bf64664165549fc64b57d37063a736ccdfbc709691861177994bb",
+   "size": 1922730,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.004.gz",
+   "path": "assets/assets.004.a312e026.gz",
+   "sha256": "a312e026d26f081dacbebc2a7f69868b87b70cbb0565b7af9aa78785f88a48fa",
+   "size": 3049239,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.005.gz",
+   "path": "assets/assets.005.e30f73f3.gz",
+   "sha256": "e30f73f3c7bac2d684bfd775baee3e6f7554d055a6eafb2bf7cc234cdeebeb31",
+   "size": 2729918,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.006.gz",
+   "path": "assets/assets.006.0b16b851.gz",
+   "sha256": "0b16b851c908f41bd8fd40b27029c400a1d2cd269adb6172677a81e18be43a78",
+   "size": 2175060,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.007.gz",
+   "path": "assets/assets.007.1ff2bdd9.gz",
+   "sha256": "1ff2bdd99970ce7ff1d76367b9198cbfce16bd6d410407bc76a8f6f6a8b42d16",
+   "size": 1822948,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.008.gz",
+   "path": "assets/assets.008.ec1e573e.gz",
+   "sha256": "ec1e573eb0cafe73fbc5d2e371277d3f5e9bfb10505796a30e736afd82be1f8d",
+   "size": 1414463,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.009.gz",
+   "path": "assets/assets.009.7c07e55f.gz",
+   "sha256": "7c07e55f1958575ab78e6badf2f522a217d777f42a8bd87b09e7074dd8b3ed2d",
+   "size": 1870125,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.010.gz",
+   "path": "assets/assets.010.fa5b7547.gz",
+   "sha256": "fa5b7547e73a365c1482500c059b708553795fedd6fbb45f4edfb3aa94890b85",
+   "size": 3611021,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.011.gz",
+   "path": "assets/assets.011.ea25556f.gz",
+   "sha256": "ea25556f882232417ce4f708992fc45d0d38082c738ad5a801faeaa0c03fe0f0",
+   "size": 2650832,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.012.gz",
+   "path": "assets/assets.012.cb4a8002.gz",
+   "sha256": "cb4a800239d9eda1a74cb2676686c84e7336921bfb5c6fc8461c4204f11ce7fe",
+   "size": 6007245,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.013.gz",
+   "path": "assets/assets.013.4160bd2d.gz",
+   "sha256": "4160bd2d10cbd47bd93dcbef83a40f6e04f0da6adb79840ce5b2294c6b4b3e52",
+   "size": 7362477,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.014.gz",
+   "path": "assets/assets.014.80a4ce00.gz",
+   "sha256": "80a4ce007db9d6a6c291acaadb9d69a282c51f3b58b168da0580046b2752fa73",
+   "size": 2236520,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.015.gz",
+   "path": "assets/assets.015.8a4dc2e7.gz",
+   "sha256": "8a4dc2e7bd1dce3f1619019f56e70d63595f435d9a4b92c421ae137999fca153",
+   "size": 7794337,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.016.gz",
+   "path": "assets/assets.016.f1f8a992.gz",
+   "sha256": "f1f8a992364ed206cbf03670579b6771b8b7ca05384f9aac63424e4efb9f68c2",
+   "size": 2481385,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.017.gz",
+   "path": "assets/assets.017.432b53a2.gz",
+   "sha256": "432b53a23e81054ceae4373d5aace44e5d5ab556889cb633a8c50e6fe86657a2",
+   "size": 9388497,
+   "raw": 14680064,
+   "kind": "assets"
+  },
+  {
+   "name": "assets.018.gz",
+   "path": "assets/assets.018.b678e491.gz",
+   "sha256": "b678e4911a7b0369d71c12d90fad26d7cb702b5db788acfdfa89d192d36e08e1",
+   "size": 386947,
+   "raw": 463622,
+   "kind": "assets"
+  }
+ ]
+}
